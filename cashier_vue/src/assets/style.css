@@ -1,0 +1,500 @@
+/* = cashier ================== */
+html, body {
+    height: 100%;
+}
+
+#app{
+    height: 100%;
+}
+
+.logistics-container{
+    height: 100%;
+}
+
+.vue-page-views{
+    height: 100%;
+}
+
+.bl_cashier_page{
+    background: url("/src/assets/images/cashier/77cv_new.png") repeat #ddd;
+    padding: 4%;
+    color: #907c73;
+    font-family: 'GothamPro-Light';
+    height: 100%;
+    font-size: 1.7rem;
+}
+
+.bl_cashier_page .site_logo_big{
+    width: 100%;
+    min-height: 300px;
+    background: url("/src/assets/images/cashier/logo_big.jpg") no-repeat center;
+    background-size: contain;
+}
+
+.bl_cashier_page ._success_text{
+    font-size: 4rem;
+    font-family: "GothamPro-Bold";
+    text-align: center;
+    text-transform: uppercase;
+    line-height: 60px;
+}
+
+.bl_cashier_page .bl_cashier_page_container{
+    display: grid;
+    grid-template-columns: auto 30%;
+    grid-gap: 2%;
+    height: 100%
+    /* gap: 20px;*/
+}
+
+.bl_cashier_page ._cashier_page_left{
+    background: #fefefe;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 6px #907c73;
+    position: relative;
+}
+
+.bl_cashier_page .bg-picture-file{
+    width: 100%;
+}
+
+.bl_cashier_page ._cashier_page_right{
+    background: #fefefe;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 6px #907c73;
+    position: relative;
+}
+
+.bl_cashier_page .page_container{
+    min-height:100%;
+    position:relative;
+}
+.bl_cashier_page ._cashier_page_right .page_container{
+    min-height:85%;
+}
+
+.bl_cashier_page .page_container.page_success{
+    display: grid;
+    place-items: center;
+}
+
+.bl_cashier_page .page_footer{
+    position: absolute;
+    bottom: 20px;
+    left: 0px;
+    width: 100%;
+    padding: 0px 20px;
+}
+
+.bl_cashier_page ._cashier_page_left .page_footer{
+    padding: 0px 40px;
+    bottom: 40px;
+}
+
+.bl_cashier_page ._cashier_page_right .page_footer{
+
+}
+
+.bl_cashier{}
+.bl_cashier .b_table_cashier{}
+
+.bl_cashier .b_table_cashier .b_table_cashier_top{
+    margin-bottom: 10px;
+}
+.bl_cashier .b_table_cashier .b_table_cashier_top .tr_line{
+    font-family: 'GothamPro-Bold';
+}
+.bl_cashier .b_table_cashier .b_table_cashier_bottom{}
+.bl_cashier .b_table_cashier .tr_line{
+    display: grid;
+    grid-template-columns: auto 10% 10% 10%;
+    grid-gap: 5px;
+}
+
+.bl_cashier .b_table_cashier .tr_line{
+    margin-bottom: 2px;
+    padding-bottom: 2px;
+}
+
+.bl_cashier .b_table_cashier .tr_line ._td_item{
+
+}
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_id{}
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_name{}
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_count{
+    text-align: center;
+    display: grid;
+    place-items: center;
+}
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_price{
+    text-align: right;
+    display: grid;
+    place-items: center;
+}
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_amount{
+    text-align: right;
+    display: grid;
+    place-items: center;
+}
+
+
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_price div,
+.bl_cashier .b_table_cashier .tr_line ._td_item._td_amount div{
+    text-align: right;
+    width: 100%;
+}
+
+.bl_cashier .b_table_cashier .b_table_cashier_top .tr_line ._td_item._td_price div,
+.bl_cashier .b_table_cashier .b_table_cashier_top .tr_line ._td_item._td_amount div{
+    text-align: right;
+    width: 100%;
+}
+
+.bl_cashier .b_table_cashier .tr_line ._td_item ._td_amount_discount{}
+
+.bl_cashier_page .bl_qrpay{}
+
+.bl_cashier_page .bl_qrpay .b_title{
+    /*font-size: 18px;*/
+    margin-bottom: 5px;
+    font-family: "GothamPro-Bold";
+    text-align: center;
+}
+.bl_cashier_page .bl_qrpay .b_qr_img{
+    text-align: center;
+}
+.bl_cashier_page .bl_qrpay .b_qr_img img{
+    max-width: 300px;
+}
+
+
+.bl_cashier_page ._items_total{
+    display: grid;
+    grid-template-columns: auto 30%;
+}
+.bl_cashier_page ._items_total ._total_left{}
+.bl_cashier_page ._items_total ._total_info{
+
+}
+.bl_cashier_page ._items_total ._total_info ._info_item{
+    margin-bottom: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.bl_cashier_page ._items_total ._total_info ._info_item ._info_title{
+    font-family: "GothamPro-Bold";
+    text-align: right;
+    /*font-size: 15px;*/
+}
+.bl_cashier_page ._items_total ._total_info ._info_item ._info_value{
+    text-align: right;
+}
+
+.bl_cashier_page ._items_total ._total_info ._info_item:last-child{
+    margin-bottom: 0px;
+}
+
+
+.b_line_info{
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрирует и полосу, и иконки */
+    width: 100%;
+}
+
+.b_line_info ._list_top{
+    width: 30%;
+    height: 2px;
+    background: #907c73;
+    margin: 0px auto;
+}
+
+.b_line_info ._list_pict{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+    grid-gap: 5px;
+    place-items: center;
+    width: 100%;
+    max-width: 350px; /* ограничение ширины для центрирования */
+}
+
+.b_line_info ._it_pict_{
+    width: 40px;
+    height: 40px;
+}
+
+.b_line_info ._it_pict_._pict_1{
+    background: url("/src/assets/images/cashier/pict_1.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.b_line_info ._it_pict_._pict_2{
+    background: url("/src/assets/images/cashier/pict_2.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.b_line_info ._it_pict_._pict_3{
+    background: url("/src/assets/images/cashier/pict_3.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.b_line_info ._it_pict_._pict_4{
+    background: url("/src/assets/images/cashier/pict_4.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.b_line_info ._it_pict_._pict_5{
+    background: url("/src/assets/images/cashier/pict_5.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.b_line_info ._it_pict_._pict_6{
+    background: url("/src/assets/images/cashier/pict_6.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.b_line_info ._it_pict_._pict_7{
+    background: url("/src/assets/images/cashier/pict_7.jpg") no-repeat center;
+    background-size: cover;
+}
+
+/* =================== */
+@media screen and (max-width: 1440px) {
+    .bl_cashier_page ._success_text {
+        font-size: 3.5rem;
+    }
+
+    .bl_cashier_page ._cashier_page_left{
+        padding: 20px;
+    }
+
+    .bl_cashier_page ._cashier_page_left .page_footer{
+        padding: 0px 20px;
+        bottom: 20px;
+    }
+
+    .bl_cashier_page .bl_cashier_page_container{
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    .b_line_info ._list_pict{
+        grid-template-columns: repeat(auto-fit, minmax(25px, 1fr));
+    }
+
+    .b_line_info ._it_pict_ {
+        width: 30px;
+        height: 30px;
+    }
+
+    .bl_cashier_page ._success_text {
+        font-size: 3rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .btn_show_prd_list {
+        margin-left: 0px;
+        margin-top: 6px;
+    }
+
+    .bl_cashier_page .bl_cashier_page_container{
+        grid-template-columns: auto 35%;
+        font-size: 12px;
+    }
+
+    .bl_cashier_page ._items_total{
+        grid-template-columns: auto 30%;
+    }
+
+    .bl_cashier_page ._items_total ._total_info ._info_item ._info_title{
+        font-size: 12px;
+    }
+
+    .bl_cashier_page .bl_qrpay .b_title{
+        font-size: 14px;
+    }
+
+    .bl_cashier_page .bl_qrpay .b_qr_img img{
+        max-width: 120px;
+    }
+
+    .b_line_info ._it_pict_{
+        width: 25px;
+        height: 25px;
+    }
+
+    .bl_cashier_page ._success_text{
+        font-size: 2rem;
+        line-height: 35px;
+    }
+
+    .bl_cashier_page .site_logo_big{
+        min-height: 130px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .b_line_info ._list_pict {
+        grid-template-columns: repeat(auto-fit, minmax(20px, 1fr));
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    .bl_cashier_page .bl_cashier_page_container{
+        display: block;
+        grid-template-columns:inherit;
+        grid-gap: inherit;
+        height: inherit;
+    }
+
+    .bl_cashier_page ._success_text{
+        font-size: 1.5rem;
+    }
+
+    .bl_cashier_page ._cashier_page_left{
+        margin-bottom: 20px;
+    }
+
+    .bl_cashier_page .site_logo_big {
+        width: 200px;
+        min-height: 300px;
+        background: url(/src/assets/images/cashier/logo_big.jpg) no-repeat center;
+        background-size: contain;
+    }
+
+    .b_line_info ._list_pict {
+        max-width: 320px;
+    }
+
+    .header__inner_container {}
+
+    .btn_search_order {
+        font-size: 12px;
+    }
+
+    .modal-content .modal-footer {
+        display: block;
+    }
+
+    .modal-content .modal-footer .form_btn_item {
+        display: block;
+        margin: 0px;
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 10px 2px;
+        font-weight: bold;
+    }
+
+    .modal-content .modal-footer .form_btn_item:first-child {
+        margin-bottom: 40px;
+        padding: 20px 0px;
+        font-size: 17px;
+    }
+
+    .btn_all_router .address-router-map {
+        /*text-decoration: none;*/
+        font-size: 14px;
+    }
+
+    .form_search_orders_picture .bl_search_history {
+        display: block;
+    }
+
+    .form_search_orders_picture .bl_search_history .form-group {
+        margin-bottom: 15px;
+    }
+
+    .bl_search_orders.bl_search_history input[type='submit'] {
+        margin-top: 0px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+
+    .b_line_info ._it_pict_ {
+        width: 30px;
+        height: 30px;
+    }
+
+    .bl_prd_rating_info ._rating_top {
+        display: block;
+    }
+
+    .table-striped thead .st_thead {
+        background: #6fbc51;
+    }
+
+    .st_td_order_name .st_order_name {
+        font-size: 13px;
+    }
+
+    .delivery-date-box {
+        margin-left: 0px;
+    }
+
+    .delivery-date-box label {
+        margin-right: 5px;
+    }
+
+
+    .btn_search_order {
+        height: 38px;
+        line-height: 25px;
+        font-size: 14px;
+        width: 150px;
+        margin-left: 15px;
+    }
+
+    .btn_show_prd_list {
+        /*margin-left: 10px;*/
+        margin-top: 6px;
+    }
+
+    .bl_manage_order_page {
+        font-size: 14px;
+    }
+
+    ._item_order_prd_list table thead td {
+        line-height: 10px;
+        text-align: left;
+    }
+
+
+    ._item_order_prd_list table td {
+        padding: 0px 4px 4px 0px;
+        cursor: inherit;
+        text-align: left;
+    }
+
+    ._item_order_prd_list table td.td_st_name {
+        padding-left: 5px;
+    }
+
+    ._item_order_prd_list table td.td_st_name {
+        width: 27%;
+    }
+
+    ._item_order_prd_list table td.td_st_val {
+        width: 73%;
+    }
+
+    ._item_order_prd_list .colspan_3 {
+        padding-top: 20px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .b_line_info ._it_pict_ {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+
+}
